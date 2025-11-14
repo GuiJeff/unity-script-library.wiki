@@ -24,4 +24,4 @@ The documentation is organized into two main formats:
     -   [Utilities](Utilities)
 
 2.  **Individual Script Reference:** A dedicated page for each script, containing technical details such as serialized fields, methods, and Unity events.
-    -   *Example:* [[Core - AudioPlayer|AudioPlayer]]
+    -   *Example:* [[AudioPlayer|Core - AudioPlayer]]
