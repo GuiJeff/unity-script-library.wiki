@@ -2,7 +2,7 @@
 
 ## Summary
 
-The **Player** script is a **MonoBehaviour** component located in the `gameplay/` folder. Its main function is: **Controls the movement and behavior of a player in a shooter/spaceship game.**
+The **Player** script is a **MonoBehaviour** component located in the `movement/` folder. Its main function is: **Controls the movement and behavior of a player in a shooter/spaceship game.**
 
 ## Serialized Fields
 
