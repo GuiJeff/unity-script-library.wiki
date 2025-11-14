@@ -17,11 +17,11 @@ This repository is a collection of ready-to-use C# scripts, designed to accelera
 The documentation is organized into two main formats:
 
 1.  **Documentation by System:** Pages that group scripts by their main folder/function, providing a high-level view of how the systems interact.
-    -   [Core Systems](Home)
-    -   [Gameplay Systems](Home)
-    -   [Movement Systems](Home)
-    -   [UI](Home)
-    -   [Utilities](Home)
+    -   [Core Systems](Core Systems)
+    -   [Gameplay Systems](Gameplay Systems)
+    -   [Movement Systems](Movement Systems)
+    -   [UI](UI)
+    -   [Utilities](Utilities)
 
 2.  **Individual Script Reference:** A dedicated page for each script, containing technical details such as serialized fields, methods, and Unity events.
     -   *Example:* [AudioPlayer](AudioPlayer)
