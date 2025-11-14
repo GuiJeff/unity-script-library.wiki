@@ -122,21 +122,6 @@ This page documents all scripts located in the `gameplay/` folder of the reposit
 **Usage Example:** Attach to a GameObject in Unity. Configure serialized fields in the Inspector.
 
 ---
-## [NewMonoBehaviourScript](Gameplay Systems)
-
-**Purpose:** Manages an aspect of the game related to gameplay.
-
-**Key Responsibilities:**
-- Control the main logic of the **NewMonoBehaviourScript** class.
-
-**Lifecycle Notes and Interactions:**
-- **Unity Events:** *No Unity event methods implemented.*
-- **Required Components:** *No required components.*
-- **Assumptions:** *The script inherits from **MonoBehaviour** and expects to be attached to a GameObject.*
-
-**Usage Example:** Attach to a GameObject in Unity. Configure serialized fields in the Inspector.
-
----
 ## [PathFinder](Gameplay Systems)
 
 **Purpose:** Controls the movement of an enemy along a predefined path.
@@ -152,21 +137,7 @@ This page documents all scripts located in the `gameplay/` folder of the reposit
 **Usage Example:** Attach to a GameObject in Unity. Configure serialized fields in the Inspector.
 
 ---
-## [Player](Gameplay Systems)
 
-**Purpose:** Controls the movement and behavior of a player in a shooter/spaceship game.
-
-**Key Responsibilities:**
-- Process player input for movement.\n- Restrict movement to the screen area.
-
-**Lifecycle Notes and Interactions:**
-- **Unity Events:** `Awake`, `Start`, `Update`
-- **Required Components:** *No required components.*
-- **Assumptions:** *The script inherits from **MonoBehaviour** and expects to be attached to a GameObject.*, *Uses Unity's new Input System (UnityEngine.InputSystem).*
-
-**Usage Example:** Attach to a GameObject in Unity. Configure serialized fields in the Inspector.
-
----
 ## [QuestionSO](Gameplay Systems)
 
 **Purpose:** Scriptable Object to store data for a single quiz question.
