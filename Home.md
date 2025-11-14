@@ -24,13 +24,4 @@ The documentation is organized into two main formats:
     -   [Utilities](Home)
 
 2.  **Individual Script Reference:** A dedicated page for each script, containing technical details such as serialized fields, methods, and Unity events.
-    -   *Example:* [AudioPlayer](Home)
-
-## How to Reuse the Scripts
-
-To use these scripts in your Unity project:
-
-1.  **Clone or Download:** Download the repository or clone it via Git.
-2.  **Import:** Copy the desired script folder (e.g., `core/`) to the `Assets` folder of your Unity project.
-3.  **Configure:** Attach the script to a GameObject and configure the serialized fields (marked as `[SerializeField]` or `public`) in the Unity Inspector.
-4.  **Dependencies:** Ensure that any components or dependencies mentioned in the documentation (such as `Rigidbody2D` or `TextMeshProUGUI`) are present on the GameObject.
+    -   *Example:* [AudioPlayer](AudioPlayer)
